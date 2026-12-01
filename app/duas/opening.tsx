@@ -1,4 +1,3 @@
-// file: app/duas/opening.tsx
 import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import {
@@ -24,16 +23,16 @@ const ARABIC = `بِسْمِ اللَّهِ الرَّحْمَنِ الرَّح�
 قُلْ هُوَ اللَّهُ أَحَدٌ. اللَّهُ الصَّمَدُ. لَمْ يَلِدْ وَلَمْ يُولَدْ. وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ (3)
 
 بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
-قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ . مِن شَرِّ مَا خَلَقَ . وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ . وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ . وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ
+قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ . مِن شَرِّ مَا خَلَقَ . وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ . وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ . وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ (3)
 
 بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
-قُلْ أَعُوذُ بِرَبِّ النَّاسِ . مَلِكِ النَّاسِ . إِلَهِ النَّاسِ . مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ . الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ . مِنَ الْجِنَّةِ وَالنَّاسِ
+قُلْ أَعُوذُ بِرَبِّ النَّاسِ . مَلِكِ النَّاسِ . إِلَهِ النَّاسِ . مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ . الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ . مِنَ الْجِنَّةِ وَالنَّاسِ (3)
 
 بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
 الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ . الرَّحْمَنِ الرَّحِيمِ . مَالِكِ يَوْمِ الدِّينِ . إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ . اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ . صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ
 
 بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
-الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ . وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنزِلَ إِلَيْكَ وَمَا أُنزِلَ مِن قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ . أُولَٰئِكَ عَلَى هُدًى مِن رَّبِّهِمْ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ
+الٓمٓ . ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ هُدًى لِّلْمُتَّقِينَ . الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ . وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنزِلَ إِلَيْكَ وَمَا أُنزِلَ مِن قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ . أُولَٰئِكَ عَلَى هُدًى مِن رَّبِّهِمْ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ
 
 لَقَدْ جَاءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِالْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ . فَإِن تَوَلَّوْا فَقُلْ حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ
 
@@ -53,19 +52,19 @@ Allah is sufficient for me, and He is the best Disposer of affairs (3 times).
 I seek refuge in Allah from the accursed Shaytān. 
 In the Name of Allah, the Most Merciful, the Most Compassionate. 
 Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born. And there is none equal to Him. (3 times)
-In Name of Allah, the Most Merciful, the Most Compassionate. 
-Say: I seek refuge in the Lord of daybreak, from the evil of what He has created, and from the evil of the darkness when it settles, and from the evil of those who blow on knots, and from the evil of an envier when he envies.
-In the Name of Allah, the Most Compassionate. 
-Say: I seek refuge in the Lord of mankind, the King of mankind, the God of mankind, from the evil of the whisperer who withdraws, who whispers in the hearts of mankind, from among jinn and mankind.
 In the Name of Allah, the Most Merciful, the Most Compassionate. 
-All praise belongs to Allah, Lord of all the worlds, the Most Merciful, the Most Compassionate, Master of the Day of Judgment. You alone we worship, and You alone we ask for help. Guide us to the straight path the path of those whom You have blessed, not of those who earned Your anger, nor of those who went astray.
+Say: I seek refuge in the Lord of daybreak, from the evil of what He has created, and from the evil of the darkness when it settles, and from the evil of those who blow on knots, and from the evil of an envier when he envies. (3 times)
+In the Name of Allah, the Most Merciful, the Most Compassionate. 
+Say: I seek refuge in the Lord of mankind, the King of mankind, the God of mankind, from the evil of the whisperer who withdraws, who whispers in the hearts of mankind, from among jinn and mankind. (3 times)
+In the Name of Allah, the Most Merciful, the Most Compassionate. 
+All praise belongs to Allah, Lord of all the worlds, the Most Merciful, the Most Compassionate, Master of the Day of Judgment. You alone we worship, and You alone we ask for help. Guide us to the straight path — the path of those whom You have blessed, not of those who earned Your anger, nor of those who went astray.
 In the Name of Allah, the Most Merciful, the Most Compassionate.
-Alif, Lam, Meem. This is the Book in which there is no doubt, a guidance for the righteous those who believe in the unseen, establish prayer, and spend from what We have provided for them; and those who believe in what has been revealed to you and what was revealed before you, and they have certainty in the Hereafter. They are upon guidance from their Lord, and they are the successful.
+Alif, Lam, Meem. This is the Book in which there is no doubt, a guidance for the righteous — those who believe in the unseen, establish prayer, and spend from what We have provided for them; and those who believe in what has been revealed to you and what was revealed before you, and they have certainty in the Hereafter. They are upon guidance from their Lord, and they are the successful.
 Indeed, there has come to you a Messenger from among yourselves; it grieves him that you suffer, he is concerned over you, and to the believers he is kind and merciful. But if they turn away, then say: Allah is sufficient for me; there is no god except Him. Upon Him I rely, and He is the Lord of the Mighty Throne.
 Muhammad is not the father of any of your men, but he is the Messenger of Allah and the Seal of the Prophets, and Allah is Knowing of all things.
 O you who believe, do not raise your voices above the voice of the Prophet, nor speak loudly to him as you speak loudly to one another, lest your deeds become worthless while you do not realize.
-“Indeed, Allah and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and greet him with peace.”
-“O Allah, send Your most excellent blessings upon our master Muhammad, and Your most joyful peace, as numerous as Your knowledge encompasses. And bless him and grant him peace.”`;
+Indeed, Allah and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and greet him with peace.
+O Allah, send Your most excellent blessings upon our master Muhammad, and Your most joyful peace, as numerous as Your knowledge encompasses. And bless him and grant him peace.`;
 
 export default function Opening() {
   const router = useRouter();
@@ -130,7 +129,7 @@ export default function Opening() {
 
         <TouchableOpacity
           style={styles.namesCard}
-          onPress={() => router.push("/names")}
+          onPress={() => router.push("/names/prophet")}
           activeOpacity={0.8}
         >
           <View style={styles.namesIcon}>

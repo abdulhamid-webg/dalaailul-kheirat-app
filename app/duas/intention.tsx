@@ -24,7 +24,7 @@ const TRANSLATION = `In the Name of Allah, the Most Merciful, the Most Compassio
 
 O Allah, I intend by sending blessings upon the Prophet ﷺ to fulfill Your command, to affirm Your Prophet our master Muhammad ﷺ out of love for him, longing for him, and honoring his noble status, as he is truly deserving of that. So accept it from me through Your grace and kindness, remove the veil of heedlessness from my heart, and make me among Your righteous servants.
 
-O Allah, increase him in honor upon the honor You have already granted him, and in dignity upon the dignity You have given him, and in light upon the light from which You created him. Raise his rank among the stations of the messengers, and elevate his degree among the (levels) of the prophets.
+O Allah, increase him in honor upon the honor You have already granted him, and in dignity upon the dignity You have given him, and in light upon the light from which You created him. Raise his rank among the stations of the messengers, and elevate his degree among the levels of the prophets.
 
 And I ask You for Your pleasure and his pleasure, O Lord of the worlds, along with lasting well-being, and to grant me death upon the Book, the Sunnah, and the true community, and upon the word of faith in its true realization, without any change or alteration.
 
@@ -41,7 +41,7 @@ export default function Intention() {
         </TouchableOpacity>
         <View style={{ flex: 1 }}>
           <Text style={styles.headerTitle}>Dua of Intention</Text>
-          <Text style={styles.headerSub}>Niyyah · Before You Begin</Text>
+          <Text style={styles.headerSub}>Niyyah · Step 1</Text>
         </View>
         <View style={{ width: 40 }} />
       </View>
@@ -66,7 +66,7 @@ export default function Intention() {
           style={styles.nextBtn}
           onPress={() => router.push("/duas/opening")}
         >
-          <Text style={styles.nextText}>Continue to Opening Dua</Text>
+          <Text style={styles.nextText}>Continue · Opening Dua</Text>
           <Ionicons name="arrow-forward" size={18} color={Colors.surface} />
         </TouchableOpacity>
 

@@ -64,7 +64,8 @@ Indeed, there has come to you a Messenger from among yourselves; it grieves him 
 Muhammad is not the father of any of your men, but he is the Messenger of Allah and the Seal of the Prophets, and Allah is Knowing of all things.
 O you who believe, do not raise your voices above the voice of the Prophet, nor speak loudly to him as you speak loudly to one another, lest your deeds become worthless while you do not realize.
 Indeed, Allah and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and greet him with peace.
-O Allah, send Your most excellent blessings upon our master Muhammad, and Your most joyful peace, as numerous as Your knowledge encompasses. And bless him and grant him peace.`;
+O Allah, send Your most excellent blessings upon our master Muhammad, and Your most joyful peace, as numerous as Your knowledge encompasses. And bless him and grant him peace.
+`;
 
 export default function Opening() {
   const router = useRouter();
@@ -129,7 +130,7 @@ export default function Opening() {
 
         <TouchableOpacity
           style={styles.namesCard}
-          onPress={() => router.push("/names/prophet")}
+          onPress={() => router.push("/names")}
           activeOpacity={0.8}
         >
           <View style={styles.namesIcon}>

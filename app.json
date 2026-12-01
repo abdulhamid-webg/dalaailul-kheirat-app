@@ -2,7 +2,7 @@
   "expo": {
     "name": "Dalaailul Khairat",
     "slug": "dalaailul-kheirat",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "portrait",
     "scheme": "dalaailul",
     "userInterfaceStyle": "light",
@@ -10,15 +10,14 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.abdulhamid.dalaailul",
-      "buildNumber": "1.0.0"
+      "buildNumber": "1.0.2"
     },
     "android": {
       "package": "com.abdulhamid.dalaailul",
       "adaptiveIcon": {
         "backgroundColor": "#f9f6ef",
         "foregroundImage": "./assets/images/adaptive-icon.png"
-      },
-      "versionCode": 1
+      }
     },
     "web": {
       "bundler": "metro"
@@ -28,24 +27,12 @@
       "expo-font"
     ],
     "experiments": {
-      "typedRoutes": false
+      "typedRoutes": true
     },
     "extra": {
-      "router": {
-        "asyncRoutes": {
-          "web": true
-        }
-      },
       "eas": {
-        "projectId": "b480c595-c991-4420-8be5-3f1dc02b0a7d"
+        "projectId": "PASTE_YOUR_PROJECT_ID_HERE"
       }
-    },
-    "owner": "jabbarhamid",
-    "icon": "./assets/images/icon.png",
-    "splash": {
-      "image": "./assets/images/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#f9f6ef"
     }
   }
 }
